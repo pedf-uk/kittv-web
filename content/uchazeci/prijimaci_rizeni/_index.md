@@ -14,12 +14,14 @@ icon = "ri-calendar-todo-line"
 
 <div style="position:relative; padding-bottom:56.25%; height:0;">
 <iframe 
-        src="https://docs.google.com/presentation/d/e/2PACX-1vTbLKn0OvmVt7lJBZg33HIo7ffnm6TFhWoHuAVpN70xXIUbpkkz8IvooWFEDpuk7qZZpAceiOooZgw9/pubembed?start=false&loop=false&delayms=3000" 
+        src="https://docs.google.com/presentation/d/e/2PACX-1vTMPkQX1M1hyBp30aNYfZ6yilPUcDOWTbxk6G_4QYUJsvOWizuk9UI7sMb7DoyEwTM1RAZhfNSBPAHY/pubembed?start=false&loop=false&delayms=3000" 
         style="position:absolute; width:100%; height:100%; left:0; top:0;"
         frameborder="0" 
-        allowfullscreen mozallowfullscreen webkitallowfullscreen>
+        allowfullscreen mozallowfullscreen webkitallowfullscreen allowfullscreen="true">
 </iframe>
 </div>
+
+[Spustit prezentaci v novém okně](https://docs.google.com/presentation/d/e/2PACX-1vTMPkQX1M1hyBp30aNYfZ6yilPUcDOWTbxk6G_4QYUJsvOWizuk9UI7sMb7DoyEwTM1RAZhfNSBPAHY/pub?start=false&loop=false&delayms=3000)
 
 ## Termíny, podmínky a studijní plány
 
