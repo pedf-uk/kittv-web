@@ -9,7 +9,7 @@ icon = "ri-door-open-line"
 
 - Nejbližší dny otevřených dveří se budou konat ve dnech: **15. 12. 2026** a **27. 01. 2027**<br>
     [Aktuální harmodogram dne][PedFDDO] sledujte na webu fakulty 
-- [Prezentace] možností studia IT na naší katedře
+- [Prezentace] možností studia IT na naší katedře **15. 12. 2026 v 11:00 - 12:00**
 - [Obecné informace k přijímacímu řízení][Pedfweb] naleznete na webu fakulty.
 
 ## Další informace 
