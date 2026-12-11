@@ -1,7 +1,7 @@
 +++
 title = "Závěrečné práce"
 [extra]
-heading = "Zadávání bakalářských a diplomových prací"
+heading = "Bakalářské a diplomové práce"
 nav_right = true
 icon = "ri-file-copy-2-line"
 +++
@@ -18,16 +18,27 @@ icon = "ri-file-copy-2-line"
 - [Formulář pro zadání bakalářské práce][zadaniBP]
 - [Formulář pro zadání diplomové práce][zadaniDP]
 
-## Opatření děkana a náležitosti závěrečných prací
+## Zadávání, zpracovávání a odevzdávání závěrečných prací
 
-[Opatření děkana č. 28/2024][opad202428] o podrobnostech závěrečné práce
+[Opatření děkana č. 25/2026][opad202625] -Podrobnosti k zadávání, zpracovávání a odevzdávání závěrečných prací
+- [Příloha č. 1][opad202625p1] – Vzor bakalářské práce
+- [Příloha č. 2][opad202625p2] – Vzor diplomové práce
+- [Příloha č. 3][opad202625p3] – Vzor bakalářské práce (English version)
+- [Příloha č. 4][opad202625p4] – Vzor diplomové práce (English version)
 
-- [Příloha č. 1][opad202428p1] - Šablona bakalářská práce
-- [Příloha č. 2][opad202428p2] - Šablona diplomová práce
-- [Příloha č. 3][opad202428p3] - Šablona rigorózní práce
-- [latex-thesis-template][latex-thesis-template] - Šablona závěrečné práce pro systém LaTeX
+**Opatření děkana č. 28/2024** o podrobnostech závěrečné práce (neplatné od 10. 12. 2026)
 
-[Opatření děkana č. 2/2022][opad202202] Vypracování závěrečné práce v plánu minor (žádost)
+- [LaTeX template][latex-thesis-template] - Šablona závěrečné práce pro systém LaTeX
+
+**Opatření děkana č. 2/2022** - vypisování závěrečných prací ve sdruženém studiu
+pro studenty
+- [ŽÁDOST][opad202202] o povolení zpracování závěrečné práce ve studijním programu „minor“ 
+
+[opad202625]: https://wwwmod.pedf.cuni.cz/udeska/files/opatreni_dekana/opad_25__podrobnosti_zadavani_zpracovani_odevzdani_zp.pdf
+[opad202625p1]: https://wwwmod.pedf.cuni.cz/udeska/files/opatreni_dekana/priloha_1_vzor_bakalarska_prace.docx
+[opad202625p2]: https://wwwmod.pedf.cuni.cz/udeska/files/opatreni_dekana/priloha_2_vzor_diplomova_prace.docx
+[opad202625p3]: https://wwwmod.pedf.cuni.cz/udeska/files/opatreni_dekana/priloha_3__vzor_bakalarske_prace_(english_version).docx
+[opad202625p4]: https://wwwmod.pedf.cuni.cz/udeska/files/opatreni_dekana/priloha__4_vzor_diplomove_prace_(english_version).docx
 
 [opad202428]: https://wwwmod.pedf.cuni.cz/udeska/files/opatreni_dekana/opad_28_2024_prace_opr.pdf
 [opad202428p1]: https://wwwmod.pedf.cuni.cz/udeska/files/opatreni_dekana/opad_28_2024_priloha_1_bakalarska_prace.docx
